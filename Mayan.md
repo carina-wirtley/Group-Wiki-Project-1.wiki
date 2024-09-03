@@ -7,7 +7,7 @@ The Mayan number system was relatively simple, and very effective. It utilized a
 ### Religion in Mayan Astronomy
 Mayans had surprisingly accurate astronomy,despite not having modern devices. They had extremely close calculations for the length of a solar year, a lunar cycle, and even calculations on the orbit of Venus, and detailed information about eclipses'. **HERE** "The Mayan saw the night sky as a reflection of the Underworld." **From Gerardo Aldana**. This religious correlation led them to be very attentive to the night sky, as they used it to know what was occurring in the Underworld. There are also correlations between Mayan gods and the cycles and orbits of different planets, especially Venus. **HERE**
 ### Religion in Mayan Calendars
-
+Mayan numbers and astronomy are both necessary for creating Mayan calendars. The Mayan had three separate calendars all with different uses.
 
 
 (To anyone looking now, this is just my writing process, ignore everything that makes no sense)
