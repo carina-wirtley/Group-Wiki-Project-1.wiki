@@ -10,4 +10,18 @@ Jainism
 
 Around the 6th century BC, the Vedic religion began to wane, and a new religion started to take over, Jainism, a new religion and philosophy, which also gave us Jaina mathematics. 
 
+***
+
+Sources
+
+https://www.britannica.com/topic/Vedic-religion
+
+https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-4/#:~:text=As%20a%20result%20of%20the,Equivalence%20through%20numbers%20and%20area.
+
+https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/
+
+https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-6/
+
+
+
 (Still work in progress)
