@@ -1,5 +1,6 @@
 # Religion in Mayan Math
 
+### Introduction
 The Mayans had a rich culture, which included substantial mathematical knowledge. **HERE** They had a written number system, advanced knowledge of astronomy and an incredibly accurate calendar. **HERE** Unknown to many, all of these things were heavily influenced by Mayan religion. In fact, priests were the ones who performed Mayan mathematics. **HERE**
 
 ### Religion in Mayan Numbers
