@@ -1,2 +1,7 @@
-The impact of Greek religion on Mathematics
+# Religion in Greek Mathematics
+## Introduction
+## part 1
+## part 2
+## part 3
+## concludion
 
