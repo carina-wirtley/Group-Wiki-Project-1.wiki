@@ -66,4 +66,3 @@ Questions:
 * Do I need bullet points?
 * How do I reference pictures?
 * Should I pull in today's relevance throughout, or just add a section at the end?
-* Can we meet again?
