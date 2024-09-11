@@ -18,7 +18,7 @@ Once the numbers reached twenty they began to group the dots and lines into grou
 
 The eighteen may seem completely random and useless, especially considering it makes calculations more difficult. It had a reason though. According to Joseph (2011), "the rationale behind the Mayan numeration system was not its effectiveness as a system for calculation but the calendrical requirement of counting the days of eighteen months, each of twenty days" (p. 68). These calendars were heavily influenced by religion in Mayan society, and astronomy was required to make them, as is discussed in the next section.
 ### Religion in Mayan Astronomy
-Mayans had surprisingly accurate astronomy,despite not having modern devices. They had extremely close calculations for the length of a solar year, a lunar cycle, and even calculations on the orbit of Venus, and detailed information about eclipses'. The Mayan had religious reasons for many of their astronomical pursuits. According to Aldana (2007), "The Mayan saw the night sky as a reflection of the Underworld." (p.11). This religious correlation led them to be very attentive to the night sky, as they used it to know what was occurring in the Underworld. There are also correlations between Mayan gods and the cycles and orbits of different planets, especially Venus. Mayans had Venus tables, with very accurate calculations for Venus cycle. On each page of the table there is also three pictures. The first one is the god associated with the Venus cycle. The second is a spear-thrower, representing Venus, and the final one is a representation of the victims of the spear-throwers. The Venues tables also include what the Mayans believed to different manifestations of Venus, and victims of Venus' rising (Closs, 1986, p.206) Here is a picture of what the Mayan Venus tables looked like.
+Mayans had surprisingly accurate astronomy, despite not having modern devices. They had extremely close calculations for the length of a solar year, a lunar cycle, and even calculations on the orbit of Venus, and detailed information about eclipses'. The Mayan had religious reasons for many of their astronomical pursuits. According to Aldana (2007), "The Mayan saw the night sky as a reflection of the Underworld." (p.11). This religious correlation led them to be very attentive to the night sky, as they used it to know what was occurring in the Underworld. There are also correlations between Mayan gods and the cycles and orbits of different planets, especially Venus. Mayans had Venus tables, with very accurate calculations for Venus cycles. On each page of the table there is also three pictures. The first one is the god associated with the Venus cycle. The second is a spear-thrower, representing Venus, and the final one is a representation of the victims of the spear-throwers. The Venues tables also include what the Mayans believed to be different manifestations of Venus, and victims of Venus' rising (Closs, 1986, p.206) Here is a picture of what the Mayan Venus tables looked like.
 
 ![image](https://github.com/user-attachments/assets/4cf0d15c-7c4f-46b9-8d08-b3fd105c3aea)
 
@@ -29,7 +29,7 @@ The first one is a 260 count calendar called the chol qiij, which means ordering
 
 ![image](https://github.com/user-attachments/assets/6c244ddd-ff64-475a-bd48-2d4b384f54b6)
 
- Now, the reason this one was considered the "sacred year" is because this was the calendar used by priests for religious rituals. Each one of the Day signs "was considered a god to whom prayers and other supplications were to be made" (Joseph, 2011, p.69). In addition, "Each of the thirteen numbers could represent one of the thirteen gods of the Superior World or one of the thirteen gods of the Inferior World" (Joseph, 2011, p.70). This was a very useful calendar for religious purposes, but not very helpful to the normal person. Thus, the Mayan devised a second calendar system. The 365 day calendar. **HAAB** This calendar was used to measure the years and seasons. It consisted of eighteen twenty day months with an additional five day month at the end, and would have looked something like this illustration.
+ Now, the reason this one was considered the "sacred year" is because this was the calendar used by priests for religious rituals. Each one of the Day signs "was considered a god to whom prayers and other supplications were to be made" (Joseph, 2011, p.69). In addition, "Each of the thirteen numbers could represent one of the thirteen gods of the Superior World or one of the thirteen gods of the Inferior World" (Joseph, 2011, p.70). This was a very useful calendar for religious purposes, but not very helpful to the normal person. Thus, the Mayan devised a second calendar system. "The haab’ was a 365-day approximation to the solar year" (Aldana, 2007, p.xxix). This calendar was used to measure the years and seasons. It consisted of eighteen twenty day months with an additional five day month at the end, and would have looked something like this illustration.
 
 ![image](https://github.com/user-attachments/assets/d4cfc8ea-d8b4-44ec-ae99-4a0158f4b303)
 
@@ -37,18 +37,33 @@ Finally, there was the third calendar, the long count calendar. This calendar wa
 
 ![image](https://github.com/user-attachments/assets/b74474f9-3bd2-4038-a515-b9d4210ce9c0)
 
-Each unit had a hieroglyph that represented it, some of which were Mayans gods. In addition, the Mayans believed that when their long count calendar came back around to the beginning the Gods would return. (Däniken et al., 2010).
+Each unit had a hieroglyph that represented it, some of which were Mayans gods. In addition, the Mayans believed that when their long count calendar came back around to the beginning the Gods would return. (von Däniken et al., 2010).
 
 ### Conclusion
 Mayan religion has impacted Mayan math a lot. The main places it has impacted Mayan math are in numbers, astronomy and calendars. Math was something mainly done by Mayan priests and many Mayan gods appear as numbers. Religion also inspired the Mayans to explore astronomy, and create multiple different calendars. In the end, like many other ancient cultures, math and religion were intertwined in Mayan culture.
+
+**References**
+
+Aldana, G. (2007). _The Apotheosis of Janaab’ Pakal : Science, History, and Religion at Classic Maya Palenque_. University Press of Colorado. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=347940&site=eds-live&scope=site&ebv=EB&ppid=pp_Cover
+
+Aldana, G. (2022). _Calculating Brilliance : An Intellectual History of Mayan Astronomy at Chich'en Itza_. University of Arizona Press. https://ebookcentral.proquest.com/lib/shsu/reader.action?docID=28935672&ppg=1
+
+Closs, M. P. (1986). _Native American Mathematics_. University of Texas Press. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=2942907&site=eds-live&scope=site&ebv=EK&ppid=Page-__-1
+
+Joseph G. G. (2011). _The Crest of the Peacock: Non-European Roots of Mathematics_(3rd ed.). Princeton University Press.
+
+von Däniken, E. (2010). _Twilight of the gods : The Mayan Calendar and the Return of the Extraterrestrials_. Red Wheel/Weiser. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5531289
 
 (To anyone looking now, this is just my writing process, ignore everything that makes no sense)
 (Also, this is just general info. Formatting can be changed to match whatever everyone else does)
 
 To-Do List:
-* Add links
-* Add references/works cited
-* Add bullet points
-* Make more "user friendly"
 * Check in with group about formatting
 * Check rubric and go from there
+
+Questions:
+* What does a "fresh" perspective look like?
+* Do I need bullet points?
+* How do I reference pictures?
+* Should I pull in today's relevance throughout, or just add a section at the end?
+* Can we meet again?
