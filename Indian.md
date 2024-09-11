@@ -4,11 +4,18 @@ The Vedic Religion
 
 Around 1500 BC, a group of Indo-Aryan peoples came from modern day Iran to India, where they would follow the Vedic Religion. Vedism was a polytheistic sacrificial religion involving the worship of numerous male divinities (and a few goddesses), most of whom were connected with the sky and natural phenomena. With them, brought a collection of sacred text, known as the Vedas, and it is through these texts we gain the first literary evidence of Indian culture and hence mathematics. Vedism was a polytheistic sacrificial religion involving the worship of numerous male divinities (and a few goddesses), most of whom were connected with the sky and natural phenomena. The Vedas are primarily religious in content, but embody a large amount of astronomical knowledge. The development of astronomy and geometry came from the need to determine the correct times for Vedic ceremonies and accurate construction of altars.
 
+
+
+
 ***
 
 Jainism
 
 Around the 6th century BC, the Vedic religion began to wane, and a new religion started to take over, Jainism, a new religion and philosophy, which also gave us Jaina mathematics. 
+
+![image](https://github.com/user-attachments/assets/453999e2-8d14-4118-874e-50ff45824870)
+
+Cosmological texts detail the quantities and proportions of parts of the universe. There are many examples of the vital part mathematics plays in traditional Jain concepts of the universe.
 
 **The following the copy pasted from sources, I am still figuring out how to format the rest of this wiki page**
 
@@ -57,5 +64,7 @@ https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/
 https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-6/
 
 https://mathshistory.st-andrews.ac.uk/HistTopics/Jaina_mathematics/
+
+https://jainpedia.org/themes/principles/jain-universe/mathematics-of-the-universe/
 
 (Still work in progress)
