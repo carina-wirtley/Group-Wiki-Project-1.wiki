@@ -1,4 +1,4 @@
-Religion in India
+# Religion in India
 ***
 The Vedic Religion 
 
