@@ -1,6 +1,6 @@
 # Religion in Greek Math
 ## Introduction
-## part 1
+## Pythagoreanism
 ## part 2
 ## part 3
 ## Conclusion
