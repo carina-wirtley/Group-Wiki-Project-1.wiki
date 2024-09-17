@@ -24,6 +24,7 @@ The eighteen may seem completely random and useless, especially considering it m
 Mayans had surprisingly accurate astronomy, despite not having modern devices. They had extremely close calculations for the length of a solar year, a lunar cycle, and even calculations on the orbit of Venus, and detailed information about eclipses'. The Mayan had religious reasons for many of their astronomical pursuits. According to Aldana (2007), "The Mayan saw the night sky as a reflection of the Underworld." (p.11). This religious correlation led them to be very attentive to the night sky, as they used it to know what was occurring in the Underworld. There are also correlations between Mayan gods and the cycles and orbits of different planets, especially Venus. Mayans had Venus tables, with very accurate calculations for Venus cycles. On each page of the table there is also three pictures. The first one is the god associated with the Venus cycle. The second is a spear-thrower, representing Venus, and the final one is a representation of the victims of the spear-throwers. The Venues tables also include what the Mayans believed to be different manifestations of Venus, and victims of Venus' rising (Closs, 1986, p.206) Here is a picture of what the Mayan Venus tables looked like.
 
 ![image](https://github.com/user-attachments/assets/4cf0d15c-7c4f-46b9-8d08-b3fd105c3aea)
+(Santa, 2016)
 
  It is clear to see that religion was greatly intertwined into Mayan astronomy. That astronomy was also used to make calendars, so it is no surprise that calendars also had a lot of religious aspects to them in Mayan culture.
 ### Religion in Mayan Calendars
@@ -58,6 +59,8 @@ Jackson, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.
 Joseph G. G. (2011). _The Crest of the Peacock: Non-European Roots of Mathematics_(3rd ed.). Princeton University Press.
 
 Montgomery, J. (2014). _Maya numerals - Head-Variant Glyphs_ [Photograph]. Planet Archaeology. https://planetarchaeology.co.uk/maya-number-system/.
+
+Santa, B. (2016). _The Preface of the Venus Table of the Dresden Codex, first panel on left, and the first three pages of the Table_ [Photograph]. Science Alert. https://www.sciencealert.com/this-ancient-text-reveals-a-maya-astronomer-calculated-the-movements-of-venus-over-a-millennium-ago.
 
 Unknown. (2016). _Mayan Number System Explained_ [Photograph]. Stack Exchange. https://math.stackexchange.com/questions/1758155/mayan-number-system-explained.
 
