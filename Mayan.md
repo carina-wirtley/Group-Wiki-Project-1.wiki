@@ -7,12 +7,12 @@ The Mayans had a rich culture, which included substantial mathematical knowledge
 The Mayan number system was relatively simple, and very effective. It utilized a dot as a one and a line as a five. These were paired together to create all numbers up until twenty, as this picture shows.
 
 ![image](https://github.com/user-attachments/assets/3da9d600-dfd8-4335-9f78-62926abaafdb)
-(Jack, 2022)
+(Jackson, 2022)
 
 In addition, there was also an alternative method for writing the numbers one through nineteen using heads that are believed to be Mayan deities, as shown in this picture.
 
 ![image](https://github.com/user-attachments/assets/14eb5832-f29d-4683-8f2e-5544c6a8b424)
-(John, 2014)
+(Montgomery, 2014)
 
 Once the numbers reached twenty they began to group the dots and lines into groups that symbolized different numbers. from right to left the groups symbolized the amount of 1's, the amount of 20's, the amount of 360's, the amount of 7,200's. They also had a symbol to represent zero when there was not any in a group. The numbers each group represents is not arbitrary. The first one is one, which makes sense, as does twenty if this was a base twenty system, which it is. The next number is found by taking eighteen times twenty, and after that each number is found by taking that times twenty an additional time. This picture illustrates the concept very well. 
 
@@ -53,11 +53,11 @@ Aldana, G. (2022). _Calculating Brilliance : An Intellectual History of Mayan As
 
 Closs, M. P. (1986). _Native American Mathematics_. University of Texas Press. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=2942907&site=eds-live&scope=site&ebv=EK&ppid=Page-__-1
 
-Jack, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.com/watch?v=7BIo_uTPew0.
-
-John M. (2014). _Maya numerals - Head-Variant Glyphs_ [Photograph]. Planet Archaeology. https://planetarchaeology.co.uk/maya-number-system/.
+Jackson, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.com/watch?v=7BIo_uTPew0.
 
 Joseph G. G. (2011). _The Crest of the Peacock: Non-European Roots of Mathematics_(3rd ed.). Princeton University Press.
+
+Montgomery, J. (2014). _Maya numerals - Head-Variant Glyphs_ [Photograph]. Planet Archaeology. https://planetarchaeology.co.uk/maya-number-system/.
 
 Unknown. (2016). _Mayan Number System Explained_ [Photograph]. Stack Exchange. https://math.stackexchange.com/questions/1758155/mayan-number-system-explained.
 
