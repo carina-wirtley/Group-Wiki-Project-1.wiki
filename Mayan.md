@@ -32,6 +32,7 @@ Mayan numbers and astronomy are both necessary for creating Mayan calendars. The
 The first one is a 260 count calendar called the chol qiij, which means ordering of days (Aldana, 2022, p.39). It is commonly known as the tzolkin, meaning sacred year (Joseph, 2011, p.68), the reason for which will be discussed soon. This calendar was created with a mixture of Day signs and numerical coefficients. At the beginning of the year both would start at the first one, and each would repeat once all had been used. This sequence would come to an end and restart once the first Day sign and numerical coefficient were paired together again. This took 260 days, thus creating a 260 day calendar that looked something like this easy to understand rendition.
 
 ![image](https://github.com/user-attachments/assets/6c244ddd-ff64-475a-bd48-2d4b384f54b6)
+(Furian, 2024)
 
  Now, the reason this one was considered the "sacred year" is because this was the calendar used by priests for religious rituals. Each one of the Day signs "was considered a god to whom prayers and other supplications were to be made" (Joseph, 2011, p.69). In addition, "Each of the thirteen numbers could represent one of the thirteen gods of the Superior World or one of the thirteen gods of the Inferior World" (Joseph, 2011, p.70). This was a very useful calendar for religious purposes, but not very helpful to the normal person. Thus, the Mayan devised a second calendar system. "The haab’ was a 365-day approximation to the solar year" (Aldana, 2007, p.xxix). This calendar was used to measure the years and seasons. It consisted of eighteen twenty day months with an additional five day month at the end, and would have looked something like this illustration.
 
@@ -53,6 +54,8 @@ Aldana, G. (2007). _The Apotheosis of Janaab’ Pakal : Science, History, and 
 Aldana, G. (2022). _Calculating Brilliance : An Intellectual History of Mayan Astronomy at Chich'en Itza_. University of Arizona Press. https://ebookcentral.proquest.com/lib/shsu/reader.action?docID=28935672&ppg=1
 
 Closs, M. P. (1986). _Native American Mathematics_. University of Texas Press. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=2942907&site=eds-live&scope=site&ebv=EK&ppid=Page-__-1
+
+Furian, P. (2024). _Tzolkin, a 260-day Mesoamerican calendar used by Maya civilization of pre-Columbian Mesoamerica. Gear with 13 numbers turning a gear with 20 day names_ [Photograph]. Alamy. https://www.alamy.com/tzolkin-a-260-day-mesoamerican-calendar-used-by-maya-civilization-of-pre-columbian-mesoamerica-gear-with-13-numbers-turning-a-gear-with-20-day-names-image613615001.html?imageid=59B6BE8A-687B-4C1A-A8C1-C71BED84FBEC&p=183153&pn=1&searchId=033cf23b6f4d446218ed8ae691e7ea8c&searchtype=0.
 
 Jackson, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.com/watch?v=7BIo_uTPew0.
 
