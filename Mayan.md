@@ -42,6 +42,7 @@ The first one is a 260 count calendar called the chol qiij, which means ordering
 Finally, there was the third calendar, the long count calendar. This calendar was used to count the time that had passed since the first Mayan day, which is theorized to be about August 13, 3114 BC. It was counted in different units. The first one was a kin, and it represented a day. The next was a uinal which was 20 kins. Then a tun, which was 18 uinals. Each unit after that denoted twenty of the units before it, similar to the Mayan numeral system. Here is an accurate description of what the Mayan long count calendar looked like.
 
 ![image](https://github.com/user-attachments/assets/b74474f9-3bd2-4038-a515-b9d4210ce9c0)
+(Quirigua)
 
 Each unit had a hieroglyph that represented it, some of which were Mayans gods. In addition, the Mayans believed that when their long count calendar came back around to the beginning the Gods would return. (von Däniken et al., 2010).
 
@@ -63,6 +64,8 @@ Jackson, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.
 Joseph G. G. (2011). _The Crest of the Peacock: Non-European Roots of Mathematics_(3rd ed.). Princeton University Press.
 
 Montgomery, J. (2014). _Maya numerals - Head-Variant Glyphs_ [Photograph]. Planet Archaeology. https://planetarchaeology.co.uk/maya-number-system/.
+
+Quirigua, S. _Mayan Long Count_ [Photograph]. Mayan Calendar Time. https://www.mayan-calendar.org/index.html.
 
 Santa, B. (2016). _The Preface of the Venus Table of the Dresden Codex, first panel on left, and the first three pages of the Table_ [Photograph]. Science Alert. https://www.sciencealert.com/this-ancient-text-reveals-a-maya-astronomer-calculated-the-movements-of-venus-over-a-millennium-ago.
 
