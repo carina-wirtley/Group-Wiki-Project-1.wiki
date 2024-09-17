@@ -14,7 +14,7 @@ In addition, there was also an alternative method for writing the numbers one th
 ![image](https://github.com/user-attachments/assets/14eb5832-f29d-4683-8f2e-5544c6a8b424)
 (Montgomery, 2014)
 
-Once the numbers reached twenty they began to group the dots and lines into groups that symbolized different numbers. from right to left the groups symbolized the amount of 1's, the amount of 20's, the amount of 360's, the amount of 7,200's. They also had a symbol to represent zero when there was not any in a group. The numbers each group represents is not arbitrary. The first one is one, which makes sense, as does twenty if this was a base twenty system, which it is. The next number is found by taking eighteen times twenty, and after that each number is found by taking that times twenty an additional time. This picture illustrates the concept very well. 
+Once the numbers reached twenty they began to group the dots and lines into groups that symbolized different numbers. from right to left the groups symbolized the amount of 1's, the amount of 20's, the amount of 360's, the amount of 7,200's. They also had a symbol to represent zero when there was not any in a group. This is an early form of zero, which is really fascinating! This is one of the earliest forms of any kind of zero! The Mayans did not use zero as a number like we do today, but they did use it as a placeholder. Learning about this is very interesting because it allowed them to differentiate between numbers like 67 and 6,0007, something other cultures had difficulty with. The numbers each group represents are not arbitrary. The first one is one, which makes sense, as does twenty if this was a base twenty system, which it is. The next number is found by taking eighteen times twenty, and after that each number is found by taking that times twenty an additional time. This picture illustrates the concept very well. 
 
 ![image](https://github.com/user-attachments/assets/f0528439-45fb-41cb-803a-fffcb59e6546)
 (Unknown, 2016)
@@ -26,7 +26,7 @@ Mayans had surprisingly accurate astronomy, despite not having modern devices. T
 ![image](https://github.com/user-attachments/assets/4cf0d15c-7c4f-46b9-8d08-b3fd105c3aea)
 (Santa, 2016)
 
- It is clear to see that religion was greatly intertwined into Mayan astronomy. That astronomy was also used to make calendars, so it is no surprise that calendars also had a lot of religious aspects to them in Mayan culture.
+ It is clear to see that religion was greatly intertwined into Mayan astronomy. Another thing that is very interesting to ponder is how the Mayans came to such accurate calculations without the modern devices we have. We do not know,but we do know it must have taken a lot of thought and work. There are many ways in which we should be in awe of ancient cultures. However they came about it, Mayan astronomy was used to make calendars, so it is no surprise that calendars also had a lot of religious aspects to them in Mayan culture.
 ### Religion in Mayan Calendars
 Mayan numbers and astronomy are both necessary for creating Mayan calendars. The Mayan had three separate calendars all with different uses.
 The first one is a 260 count calendar called the chol qiij, which means ordering of days (Aldana, 2022, p.39). It is commonly known as the tzolkin, meaning sacred year (Joseph, 2011, p.68), the reason for which will be discussed soon. This calendar was created with a mixture of Day signs and numerical coefficients. At the beginning of the year both would start at the first one, and each would repeat once all had been used. This sequence would come to an end and restart once the first Day sign and numerical coefficient were paired together again. This took 260 days, thus creating a 260 day calendar that looked something like this easy to understand rendition.
@@ -44,7 +44,7 @@ Finally, there was the third calendar, the long count calendar. This calendar wa
 ![image](https://github.com/user-attachments/assets/b74474f9-3bd2-4038-a515-b9d4210ce9c0)
 (Quirigua)
 
-Each unit had a hieroglyph that represented it, some of which were Mayans gods. In addition, the Mayans believed that when their long count calendar came back around to the beginning the Gods would return. (von Däniken et al., 2010).
+Each unit had a hieroglyph that represented it, some of which were Mayans gods. In addition, the Mayans believed that when their long count calendar came back around to the beginning the Gods would return, which would have occurred in 2012 (von Däniken et al., 2010). This is quite fascinating, and even though no gods returned in 2012, perhaps scary to some. It is intriguing that the Mayan predicted the return of their Gods to a specific day. It is also fun to theorize as to what exaclty they beloved would happen when the gods returned. We do not know, but we do know that Mayan calendars were extremely important for the Mayan religion. 
 
 ### Conclusion
 Mayan religion has impacted Mayan math a lot. The main places it has impacted Mayan math are in numbers, astronomy and calendars. Math was something mainly done by Mayan priests and many Mayan gods appear as numbers. Religion also inspired the Mayans to explore astronomy, and create multiple different calendars. In the end, like many other ancient cultures, math and religion were intertwined in Mayan culture.
