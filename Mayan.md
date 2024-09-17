@@ -17,6 +17,7 @@ In addition, there was also an alternative method for writing the numbers one th
 Once the numbers reached twenty they began to group the dots and lines into groups that symbolized different numbers. from right to left the groups symbolized the amount of 1's, the amount of 20's, the amount of 360's, the amount of 7,200's. They also had a symbol to represent zero when there was not any in a group. The numbers each group represents is not arbitrary. The first one is one, which makes sense, as does twenty if this was a base twenty system, which it is. The next number is found by taking eighteen times twenty, and after that each number is found by taking that times twenty an additional time. This picture illustrates the concept very well. 
 
 ![image](https://github.com/user-attachments/assets/f0528439-45fb-41cb-803a-fffcb59e6546)
+(Unknown, 2016)
 
 The eighteen may seem completely random and useless, especially considering it makes calculations more difficult. It had a reason though. According to Joseph (2011), "the rationale behind the Mayan numeration system was not its effectiveness as a system for calculation but the calendrical requirement of counting the days of eighteen months, each of twenty days" (p. 68). These calendars were heavily influenced by religion in Mayan society, and astronomy was required to make them, as is discussed in the next section.
 ### Religion in Mayan Astronomy
@@ -57,6 +58,8 @@ Jack, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.com
 John M. (2014). _Maya numerals - Head-Variant Glyphs_ [Photograph]. Planet Archaeology. https://planetarchaeology.co.uk/maya-number-system/.
 
 Joseph G. G. (2011). _The Crest of the Peacock: Non-European Roots of Mathematics_(3rd ed.). Princeton University Press.
+
+Unknown. (2016). _Mayan Number System Explained_ [Photograph]. Stack Exchange. https://math.stackexchange.com/questions/1758155/mayan-number-system-explained.
 
 von Däniken, E. (2010). _Twilight of the gods : The Mayan Calendar and the Return of the Extraterrestrials_. Red Wheel/Weiser. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5531289
 
