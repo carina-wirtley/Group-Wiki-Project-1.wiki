@@ -51,11 +51,11 @@ Mayan religion has impacted Mayan math a lot. The main places it has impacted Ma
 
 **References**
 
-Aldana, G. (2007). _The Apotheosis of Janaab’ Pakal : Science, History, and Religion at Classic Maya Palenque_. University Press of Colorado. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=347940&site=eds-live&scope=site&ebv=EB&ppid=pp_Cover
+Aldana, G. (2007). _The Apotheosis of Janaab’ Pakal : Science, History, and Religion at Classic Maya Palenque_. University Press of Colorado. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=347940&site=eds-live&scope=site&ebv=EB&ppid=pp_Cover.
 
-Aldana, G. (2022). _Calculating Brilliance : An Intellectual History of Mayan Astronomy at Chich'en Itza_. University of Arizona Press. https://ebookcentral.proquest.com/lib/shsu/reader.action?docID=28935672&ppg=1
+Aldana, G. (2022). _Calculating Brilliance : An Intellectual History of Mayan Astronomy at Chich'en Itza_. University of Arizona Press. https://ebookcentral.proquest.com/lib/shsu/reader.action?docID=28935672&ppg=1.
 
-Closs, M. P. (1986). _Native American Mathematics_. University of Texas Press. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=2942907&site=eds-live&scope=site&ebv=EK&ppid=Page-__-1
+Closs, M. P. (1986). _Native American Mathematics_. University of Texas Press. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=2942907&site=eds-live&scope=site&ebv=EK&ppid=Page-__-1.
 
 Furian, P. (2024). _Tzolkin, a 260-day Mesoamerican calendar used by Maya civilization of pre-Columbian Mesoamerica. Gear with 13 numbers turning a gear with 20 day names_ [Photograph]. Alamy. https://www.alamy.com/tzolkin-a-260-day-mesoamerican-calendar-used-by-maya-civilization-of-pre-columbian-mesoamerica-gear-with-13-numbers-turning-a-gear-with-20-day-names-image613615001.html?imageid=59B6BE8A-687B-4C1A-A8C1-C71BED84FBEC&p=183153&pn=1&searchId=033cf23b6f4d446218ed8ae691e7ea8c&searchtype=0.
 
@@ -73,17 +73,4 @@ Unknown. (2016). _Mayan Number System Explained_ [Photograph]. Stack Exchange. h
 
 Unknown. _The Haab_ [Photograph]. Calendarr. https://www.calendarr.com/canada/.
 
-von Däniken, E. (2010). _Twilight of the gods : The Mayan Calendar and the Return of the Extraterrestrials_. Red Wheel/Weiser. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5531289
-
-(To anyone looking now, this is just my writing process, ignore everything that makes no sense)
-(Also, this is just general info. Formatting can be changed to match whatever everyone else does)
-
-To-Do List:
-* Check in with group about formatting
-* Check rubric and go from there
-
-Questions:
-* What does a "fresh" perspective look like?
-* Do I need bullet points?
-* How do I reference pictures?
-* Should I pull in today's relevance throughout, or just add a section at the end?
+von Däniken, E. (2010). _Twilight of the gods : The Mayan Calendar and the Return of the Extraterrestrials_. Red Wheel/Weiser. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5531289.
