@@ -37,6 +37,7 @@ The first one is a 260 count calendar called the chol qiij, which means ordering
  Now, the reason this one was considered the "sacred year" is because this was the calendar used by priests for religious rituals. Each one of the Day signs "was considered a god to whom prayers and other supplications were to be made" (Joseph, 2011, p.69). In addition, "Each of the thirteen numbers could represent one of the thirteen gods of the Superior World or one of the thirteen gods of the Inferior World" (Joseph, 2011, p.70). This was a very useful calendar for religious purposes, but not very helpful to the normal person. Thus, the Mayan devised a second calendar system. "The haab’ was a 365-day approximation to the solar year" (Aldana, 2007, p.xxix). This calendar was used to measure the years and seasons. It consisted of eighteen twenty day months with an additional five day month at the end, and would have looked something like this illustration.
 
 ![image](https://github.com/user-attachments/assets/d4cfc8ea-d8b4-44ec-ae99-4a0158f4b303)
+(Unknown)
 
 Finally, there was the third calendar, the long count calendar. This calendar was used to count the time that had passed since the first Mayan day, which is theorized to be about August 13, 3114 BC. It was counted in different units. The first one was a kin, and it represented a day. The next was a uinal which was 20 kins. Then a tun, which was 18 uinals. Each unit after that denoted twenty of the units before it, similar to the Mayan numeral system. Here is an accurate description of what the Mayan long count calendar looked like.
 
@@ -66,6 +67,8 @@ Montgomery, J. (2014). _Maya numerals - Head-Variant Glyphs_ [Photograph]. Plane
 Santa, B. (2016). _The Preface of the Venus Table of the Dresden Codex, first panel on left, and the first three pages of the Table_ [Photograph]. Science Alert. https://www.sciencealert.com/this-ancient-text-reveals-a-maya-astronomer-calculated-the-movements-of-venus-over-a-millennium-ago.
 
 Unknown. (2016). _Mayan Number System Explained_ [Photograph]. Stack Exchange. https://math.stackexchange.com/questions/1758155/mayan-number-system-explained.
+
+Unknown. _The Haab_ [Photograph]. Calendarr. https://www.calendarr.com/canada/.
 
 von Däniken, E. (2010). _Twilight of the gods : The Mayan Calendar and the Return of the Extraterrestrials_. Red Wheel/Weiser. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5531289
 
