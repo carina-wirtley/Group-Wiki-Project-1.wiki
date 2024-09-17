@@ -7,6 +7,7 @@ The Mayans had a rich culture, which included substantial mathematical knowledge
 The Mayan number system was relatively simple, and very effective. It utilized a dot as a one and a line as a five. These were paired together to create all numbers up until twenty, as this picture shows.
 
 ![image](https://github.com/user-attachments/assets/3da9d600-dfd8-4335-9f78-62926abaafdb)
+(Jack, 2022)
 
 In addition, there was also an alternative method for writing the numbers one through nineteen using heads that are believed to be Mayan deities, as shown in this picture.
 
@@ -49,6 +50,8 @@ Aldana, G. (2007). _The Apotheosis of Janaab’ Pakal : Science, History, and 
 Aldana, G. (2022). _Calculating Brilliance : An Intellectual History of Mayan Astronomy at Chich'en Itza_. University of Arizona Press. https://ebookcentral.proquest.com/lib/shsu/reader.action?docID=28935672&ppg=1
 
 Closs, M. P. (1986). _Native American Mathematics_. University of Texas Press. https://ezproxy.shsu.edu/login?url=https://search.ebscohost.com/login.aspx?direct=true&db=e000xna&AN=2942907&site=eds-live&scope=site&ebv=EK&ppid=Page-__-1
+
+Jack, J. (2022). _Mayan Numerals_ [Photograph]. YouTube. https://www.youtube.com/watch?v=7BIo_uTPew0.
 
 Joseph G. G. (2011). _The Crest of the Peacock: Non-European Roots of Mathematics_(3rd ed.). Princeton University Press.
 
