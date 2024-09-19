@@ -15,7 +15,7 @@ Around 1500 BC, a group of Indo-Aryan peoples came from modern day Iran to India
 
 ***
 
-Jainism
+# Jainism
 
 Around the 6th century BC, the Vedic religion began to wane, and a new religion started to take over, Jainism, a new religion and philosophy, which also gave us Jaina mathematics. 
 
@@ -50,7 +50,7 @@ Jainism, and Jaina Mathematics, never declined suddenly like the Vedic Religion,
 
 ***
 
-Sources:
+### Sources:
 
 Encyclopædia Britannica, inc. (n.d.). Vedic religion. Encyclopædia Britannica. https://www.britannica.com/topic/Vedic-religion 
 
