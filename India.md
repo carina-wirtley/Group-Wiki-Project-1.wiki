@@ -1,6 +1,6 @@
-Religion in India
-***
-# The Vedic Religion 
+# Religion in India
+
+## The Vedic Religion 
 
 ### The History of the Vedic Age
 
@@ -20,18 +20,22 @@ _This is a Vedic sacrificial altar in the shape of a falcon. It is made up of 4 
 
 ***
 
-# Jainism
+## Jainism
 
-Around the 6th century BC, the Vedic religion began to wane, and a new religion started to take over, Jainism, a new religion and philosophy, which also gave us Jaina mathematics. 
+### The Rise of Jainism
 
-The ideas of the mathematical infinite in Jaina mathematics is very interesting indeed and they evolve largely due to the Jaina's cosmological ideas. In Jaina cosmology time is thought of as eternal and without form (Jaina mathematics). This cosmology has strongly influenced Jaina mathematics in many ways and has been a motivating factor in the development of mathematical ideas of the infinite which were not considered again until the time of Cantor.
+Around the 6th century BC, the Vedic religion began to wane, this is in part due to excessive religious and social practices, so the demand for altars declined. The perception of mathematics as a concept also changed around this time, changing from "fulfilling the needs of sacrificial ritual" to "an abstract discipline to be cultivated for its own sake" (_Joseph, 2011_). It was at this time Jainism started to take over, it was was a new religion and philosophy, which also gave us Jaina mathematics. 
+
+### Jaina mathematics
+
+The ideas of the mathematical infinite in Jaina mathematics is very interesting indeed and they evolve largely due to the Jaina's cosmological ideas. In Jaina cosmology time is thought of as eternal and without form (_Jaina mathematics_). This cosmology has strongly influenced Jaina mathematics in many ways and has been a motivating factor in the development of mathematical ideas of the infinite which were not considered again until the time of Cantor.
 
 ![image](https://github.com/user-attachments/assets/453999e2-8d14-4118-874e-50ff45824870)
 
 _Cosmological texts detail the quantities and proportions of parts of the universe. There are many examples of the vital part mathematics plays in traditional Jain concepts of the universe._
 
 
-Jaina mathematics recognised five different types of infinity. infinite in one direction, infinite in two directions, infinite in area, infinite everywhere and perpetually infinite (Indian mathematics). All before infinity was "invented" by the English mathematician John Wallis in 1655 AD. "Much of the Jaina theory of infinity is extremely advanced for the time in which it was conceived" (Indian mathematics).
+Jaina mathematics recognised five different types of infinity. infinite in one direction, infinite in two directions, infinite in area, infinite everywhere and perpetually infinite (_Indian mathematics_). All before infinity was "invented" by the English mathematician John Wallis in 1655 AD. "Much of the Jaina theory of infinity is extremely advanced for the time in which it was conceived" (_Indian mathematics_).
 
 Also found in Jaina works:
 * Knowledge of the fundamental laws of indices.
@@ -46,7 +50,7 @@ Also found in Jaina works:
 * Sequences and progressions.
 
 
-Finally there's also the appearance of Permutations and Combinations in Jaina works, which appears to be an early form of Pascal triangle, called Meru Prastara, many centuries before Pascal himself "invented" it; another case where Indian contributions have been neglected severely (Indian mathematics).
+Finally there's also the appearance of Permutations and Combinations in Jaina works, which appears to be an early form of Pascal triangle, called Meru Prastara, many centuries before Pascal himself "invented" it; another case where Indian contributions have been neglected severely (_Indian mathematics_).
 
 
 ![image](https://github.com/user-attachments/assets/2fd18801-474b-4464-8567-cd54b4c8dfdb)
@@ -70,5 +74,3 @@ Joseph, G. G. (2011). The crest of the Peacock: Non-European roots of mathematic
 Mathematics in the service of religion: I. vedas and Vedangas. Maths History. (n.d.-d). https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-4/#:~:text=As%20a%20result%20of%20the,Equivalence%20through%20numbers%20and%20area 
 
 Mathematics of the universe - jainpedia. (n.d.). https://jainpedia.org/themes/principles/jain-universe/mathematics-of-the-universe/ 
-
-(Still work in progress)
