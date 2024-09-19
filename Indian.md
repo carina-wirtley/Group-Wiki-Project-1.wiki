@@ -2,13 +2,18 @@ Religion in India
 ***
 # The Vedic Religion 
 
-## The History of the Vedic Age
+### The History of the Vedic Age
 
-Around 1500 BC, a group of Indo-Aryan peoples came from modern day Iran to India, where they would follow the Vedic Religion. Vedism was a polytheistic sacrificial religion involving the worship of numerous male divinities (and a few goddesses), most of whom were connected with the sky and natural phenomena. With them, brought a collection of sacred text, known as the Vedas, and it is through these texts we gain the first literary evidence of Indian culture and hence mathematics (_Ian G Pearce, Mathematics_). In fact, we refer to this period as the Vedic age because of the Vedas. Additionally, the Vedas was origionally transmitted orally from one guru to another for generations, up until the 5th century BC (_Vedic Religion_). After the 5th century, the texts were finally written down, in which the surviving texts gave us knowledge of their religion and also "certain rites that continue to be observed within the framework of modern Hinduism" (_Vedic religion_).
+Around 1500 BC, a group of Indo-Aryan peoples came from modern day Iran to India, where they would follow the Vedic Religion. Vedism was a polytheistic sacrificial religion involving the worship of numerous male divinities (and a few goddesses), most of whom were connected with the sky and natural phenomena. They were also in procession of a collection of sacred text, known as the Vedas, and it is through these texts we gain the first literary evidence of Indian culture and hence mathematics (_Ian G Pearce, Mathematics_). In fact, we refer to this period as the Vedic age because of the Vedas. Additionally, the Vedas was originally transmitted orally from one guru to another for generations, up until the 5th century BC (_Vedic Religion_). After the 5th century, the texts were finally written down, in which the surviving texts gave us knowledge of their religion and also "certain rites that continue to be observed within the framework of modern Hinduism" (_Vedic Religion_). Vedism was a polytheistic sacrificial religion involving the worship of numerous male divinities (and a few goddesses), most of whom were connected with the sky and natural phenomena.
 
-## The Mathematics of the Vedic People
+### The Mathematics of the Vedic People
 
- Vedism was a polytheistic sacrificial religion involving the worship of numerous male divinities (and a few goddesses), most of whom were connected with the sky and natural phenomena. The Vedas are primarily religious in content, but embody a large amount of astronomical knowledge. The development of astronomy and geometry came from the need to determine the correct times for Vedic ceremonies and accurate construction of altars.
+The Vedas are primarily religious in content, but embody a large amount of astronomical knowledge. The development of astronomy and geometry came from the need to determine the correct times for Vedic ceremonies and accurate construction of altars. One such altar was designed in the shape of a falcon. There were other constructions but they are of little mathematical interest (_Joseph, 2011_).
+
+
+![image](https://github.com/user-attachments/assets/02611d50-d221-488e-a287-7869626c63d6)
+
+_This is a Vedic sacrificial altar in the shape of a falcon. It is made up of 4 different types of bricks, 60 a-type, 46 b-type, 6 c-type, and 24 d-type._
 
 
 
@@ -59,6 +64,8 @@ Indian mathematics. Maths History. (n.d.-a). https://mathshistory.st-andrews.ac.
 Jaina mathematics. Maths History. (n.d.-b). https://mathshistory.st-andrews.ac.uk/HistTopics/Jaina_mathematics/ 
 
 Jainism. Maths History. (n.d.-c). https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-6/ 
+
+Joseph, G. G. (2011). The crest of the Peacock: Non-European roots of mathematics. Princeton University Press. 
 
 Mathematics in the service of religion: I. vedas and Vedangas. Maths History. (n.d.-d). https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-4/#:~:text=As%20a%20result%20of%20the,Equivalence%20through%20numbers%20and%20area 
 
