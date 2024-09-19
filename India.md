@@ -12,8 +12,7 @@ The Vedas are primarily religious in content, but embody a large amount of astro
 
 
 ![image](https://github.com/user-attachments/assets/02611d50-d221-488e-a287-7869626c63d6)
-
-_This is a Vedic sacrificial altar in the shape of a falcon. It is made up of 4 different types of bricks, 60 a-type, 46 b-type, 6 c-type, and 24 d-type._
+_This is a Vedic sacrificial altar in the shape of a falcon. It is made up of 4 different types of bricks, 60 a-type, 46 b-type, 6 c-type, and 24 d-type (_Joseph, 2011_)._
 
 
 
@@ -31,8 +30,7 @@ Around the 6th century BC, the Vedic religion began to wane, this is in part due
 The ideas of the mathematical infinite in Jaina mathematics is very interesting indeed and they evolve largely due to the Jaina's cosmological ideas. In Jaina cosmology time is thought of as eternal and without form (_Jaina mathematics_). This cosmology has strongly influenced Jaina mathematics in many ways and has been a motivating factor in the development of mathematical ideas of the infinite which were not considered again until the time of Cantor.
 
 ![image](https://github.com/user-attachments/assets/453999e2-8d14-4118-874e-50ff45824870)
-
-_Cosmological texts detail the quantities and proportions of parts of the universe. There are many examples of the vital part mathematics plays in traditional Jain concepts of the universe._
+_Cosmological texts detail the quantities and proportions of parts of the universe. There are many examples of the vital part mathematics plays in traditional Jain concepts of the universe (_Mathematics of the universe_)._
 
 
 Jaina mathematics recognised five different types of infinity. infinite in one direction, infinite in two directions, infinite in area, infinite everywhere and perpetually infinite (_Indian mathematics_). All before infinity was "invented" by the English mathematician John Wallis in 1655 AD. "Much of the Jaina theory of infinity is extremely advanced for the time in which it was conceived" (_Indian mathematics_).
@@ -54,14 +52,17 @@ Finally there's also the appearance of Permutations and Combinations in Jaina wo
 
 
 ![image](https://github.com/user-attachments/assets/2fd18801-474b-4464-8567-cd54b4c8dfdb)
+(_Halai, 2020_)
 
-Jainism, and Jaina Mathematics, never declined suddenly like the Vedic Religion, however around the 6th century, India was experiencing a decline politically and even mathematically. It was at this the work of a mathematician named Aryabhata would summarize all of Indian mathematics up to his time, and brought about the Classical period of Indian mathematics, bringing the sub-continent to a new era of intellectual resurgence, which lasted for 600 years.
+Jainism, and Jaina Mathematics, never declined suddenly like the Vedic Religion, however around the 6th century AD, India was experiencing a decline politically and even mathematically. It was at this the work of a mathematician named Aryabhata would summarize all of Indian mathematics up to his time, and brought about the Classical period of Indian mathematics, bringing the sub-continent to a new era of intellectual resurgence, which lasted for 600 years.
 
 ***
 
 ### Sources:
 
 Encyclopædia Britannica, inc. (n.d.). Vedic religion. Encyclopædia Britannica. https://www.britannica.com/topic/Vedic-religion 
+
+Halai, C. (2020, August 2). Pingala’s algorithm part vi: Meru Prastaar - Indic Today. Indic Today - Indic Today. https://www.indica.today/quick-reads/pingalas-algorithm-meru-prastaar/ 
 
 Indian mathematics. Maths History. (n.d.-a). https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/ 
 
