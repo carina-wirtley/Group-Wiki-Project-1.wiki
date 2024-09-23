@@ -60,6 +60,8 @@ In conclusion, Hypatia was one of the first women to study and teach mathematics
 
 **Sources:**
 
+Stefon, M. (n.d.). Hypatia. Encyclopædia Britannica. https://www.britannica.com/biography/Hypatia 
+
 
 
 
