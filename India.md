@@ -1,6 +1,5 @@
 # Religion in India
-
-## The Vedic Religion 
+ 
 
 ### The History of the Vedic Age
 
@@ -19,7 +18,7 @@ _This is a Vedic sacrificial altar in the shape of a falcon. It is made up of 4 
 
 ***
 
-## Jainism
+
 
 ### The Rise of Jainism
 
