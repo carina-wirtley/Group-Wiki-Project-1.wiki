@@ -57,7 +57,7 @@ Jainism, and Jaina Mathematics, never declined suddenly like the Vedic Religion,
 
 ***
 
-### Sources:
+### Sources
 
 Encyclopædia Britannica, inc. (n.d.). Vedic religion. Encyclopædia Britannica. https://www.britannica.com/topic/Vedic-religion 
 
