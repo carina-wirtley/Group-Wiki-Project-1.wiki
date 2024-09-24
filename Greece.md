@@ -4,6 +4,7 @@ Religion has impacted math in so many ways, in this section we will talk about h
 
 ## Pythagoreanism
 Pythagoras thought that math was the answer to all of life's questions and life itself. Pythagoras is probably the first name that you think of when thinking about Greek mathematicians who were influenced by religion. Pythagoras founded a religion called Pythagoreanism, which was centered around numbers. Numbers were infinite and real. 
+
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.grc.nasa.gov%2Fwww%2Fk-12%2Fairplane%2Fpythag.html&psig=AOvVaw1dcGrqCrAKSZ-ViEaX63Vh&ust=1727262753616000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJiVwai524gDFQAAAAAdAAAAABAJ)
 
 ## Zero as a number
@@ -12,7 +13,9 @@ A lot of the ancient Greeks did not believe that zero was a number or had any re
 ## Conclusion
 The impact of religion on Greek math was of great importance to how math is today and how it is used. 
 
+
 Sources:
+
 3 ancient Greek mathematics. (n.d.). https://www.math.uci.edu/~ndonalds/math184/greece.pdf 
 
 Nelson, E. (n.d.). Mathematics and Faith. https://doi.org/http://www.math.princeton.edu/∼nelson/papers.html 
