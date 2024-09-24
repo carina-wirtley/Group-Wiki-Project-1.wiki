@@ -12,7 +12,11 @@ A lot of the ancient Greeks did not believe that zero was a number or had any re
 ## Conclusion
 The impact of religion on Greek math was of great importance to how math is today and how it is used. 
 
+Sources:
 3 ancient Greek mathematics. (n.d.). https://www.math.uci.edu/~ndonalds/math184/greece.pdf 
+
 Nelson, E. (n.d.). Mathematics and Faith. https://doi.org/http://www.math.princeton.edu/∼nelson/papers.html 
+
 Thesleff, H. (2024, September 3). Pythagoreanism. Encyclopedia Britannica. https://www.britannica.com/science/Pythagoreanism
+
 Seife, C. (2000). Zero: The biography of a dangerous idea. Penguin books. 
