@@ -61,7 +61,10 @@ In conclusion, Hypatia was one of the first women to study and teach mathematics
 **Sources:**
 
 Stefon, M. (n.d.). Hypatia. Encyclopædia Britannica. https://www.britannica.com/biography/Hypatia 
-
+Chrysopoulos, P. (2024, March 27). Hypatia: The female Greek philosopher killed for her beliefs. GreekReporter.com. https://greekreporter.com/2024/03/27/hypatia-greek-philosopher/ 
+Hypatia of Alexandria: Life: Contribution: Death. Cuemath. (2020, December 16). https://www.cuemath.com/learn/mathematics/geometry-hypatia-of-alexandria/ 
+Aavriti. (2024, June 17). Hypatia’s contribution in Mathematics. StudiousGuy. https://studiousguy.com/hypatias-contribution-in-mathematics/#google_vignette 
+Chrysopoulos, P. (2024a, March 27). Hypatia: The female Greek philosopher killed for her beliefs. GreekReporter.com. https://greekreporter.com/2024/03/27/hypatia-greek-philosopher/ 
 
 
 
