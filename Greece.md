@@ -1,6 +1,6 @@
 # Religion in Greek Math
 ## Introduction
-Religion has impacted math in so many ways, in this section we will talk about how religion played a role in Greek mathematics. We will speak of Pythagoras and his faith, and discuss what the Greeks thought about zero. 
+Religion has impacted math in so many ways, in this section we will talk about how religion played a role in Greek mathematics. We will speak of Pythagoras and his faith, and discuss what the Greeks thought about zero. Phyisthoras is known for more than the pythagrarus theory 
 
 ## Pythagoreanism
 Pythagoras thought that math was the answer to all of life's questions and life itself. Pythagoras is probably the first name that you think of when thinking about Greek mathematicians who were influenced by religion. Pythagoras founded a religion called Pythagoreanism, which was centered around numbers. Numbers were infinite and real. 
