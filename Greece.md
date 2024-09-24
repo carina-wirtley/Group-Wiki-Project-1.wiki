@@ -6,9 +6,7 @@ Religion has impacted math in so many ways, in this section we will talk about h
 Pythagoras thought that math was the answer to all of life's questions and life itself. 
 
 ## Zero as a number
-![image](https://github.com/user-attachments/assets/ce1b6e26-a27f-432f-8ed2-05bef20a8859)
-
-## Conclusion
+A lot of the ancient Greeks did not believe that zero was a number or had any real meaning or use. Pythagoras was said to think that zero was just the concept of nothingness and void. He believed that it went against everything thing else in the world because everything came from one thing. They had known about fractions but instead of thinking that the number was getting closer and closer to 0 they just believed that it was just getting smaller. They knew about the concept of 0 but would not consider it a real number like 1- 9. Since they cannot fully grasp the concept of 0 they also couldn't understand the concept of Infinity. ## Conclusion
 The impact of religion on Greek math was of great importance to how math is today and how it is used. 
 
 
